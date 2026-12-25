@@ -1,8 +1,17 @@
 # Website — Project
 
-## Objetivo
+## Objetivos (Pontos de Referência)
 
-Desenvolvimento do website da empresa cliente.
+
+
+### MEMORIAL 
+https://www.funerariarodrigues.com/necrologia/
+
+### CATÁLOGO
+https://mtfuneraria.pt/artigos-funerarios/
+
+
+Desenvolvimento do website da empresa cliente e integração com a plataforma de dados e marketing existentes
 Questões relacionadas com a escolha da tecnologia e funcionalidades do site: https://thehackernews.com/2026/10/attackers-exploit-cvss-100-bricksforge.html?m=1
 
 ## Stakeholder
