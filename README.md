@@ -23,6 +23,7 @@ Questões relacionadas com a escolha da tecnologia e funcionalidades do site: ht
  * Marta
  * Ana
  * Telmo
+ * Sajid
 
 ## Equipa Agilstore
 
