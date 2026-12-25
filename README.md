@@ -6,6 +6,7 @@
 
 ### MEMORIAL 
 https://www.funerariarodrigues.com/necrologia/
+layout de partilha no facebook: https://www.funerariagandra.com/falecido/MARIA-ARMINDA-DA-SILVA-ALMEIDA-CUNHA/2718
 
 ### CATÁLOGO
 https://mtfuneraria.pt/artigos-funerarios/
